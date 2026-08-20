@@ -113,5 +113,9 @@ About and is the sharpest differentiator on the page, so it now heads Approach.
 ## SEO / semantics
 
 Semantic landmarks, one `h1`, headings in order, and a `ProfessionalService` JSON-LD block in
-`<head>` carrying address, phone, founding date, the three people and subject keywords. That block
-is a second copy of those facts — update it whenever contact details or positioning change.
+`<head>` carrying address, founding date, the three people and subject keywords. That block is a
+second copy of those facts — update it whenever contact details or positioning change.
+
+The telephone number is deliberately absent from **both** the page and the JSON-LD, so nothing
+publishes what the page withholds. To restore it, add the Telephone row back to `.contact-grid`
+and `"telephone":"+1-301-318-5121",` to the JSON-LD — both, or neither.
